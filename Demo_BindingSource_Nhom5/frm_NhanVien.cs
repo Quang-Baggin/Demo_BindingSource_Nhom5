@@ -26,7 +26,7 @@ namespace Demo_BindingSource_Nhom5
         }
         private void CauHinhGiaoDien()
         {
-            btnXuatExcel.Visible = false;           // nút này không dùng trong demo
+            
 
             cbmChucVu.DropDownStyle = ComboBoxStyle.DropDownList;
             cbmChucVu.Items.AddRange(new object[] { "Quản lý", "Thu ngân", "Phục vụ", "Kỹ thuật" });
@@ -140,11 +140,8 @@ namespace Demo_BindingSource_Nhom5
             ThucHien(() =>
             {
                 using var db = new QLNVDbContext();
-                db.NhanViens.Add(nv);
-                db.SaveChanges();                   // 1. lưu CSDL (nv.Id được cấp)
-
-                bs.Add(nv);                         // 2. bảng tự thêm dòng
-                bs.Position = bs.Count - 1;
+                db.NhanViens.Add(nv);db.SaveChanges();
+                bs.Add(nv);bs.Position = bs.Count - 1;
             });
         }
 
@@ -158,9 +155,7 @@ namespace Demo_BindingSource_Nhom5
             ThucHien(() =>
             {
                 using var db = new QLNVDbContext();
-                db.NhanViens.Update(nv);
-                db.SaveChanges();
-
+                db.NhanViens.Update(nv);db.SaveChanges();
                 bs[bs.Position] = nv;               // bảng tự cập nhật dòng
             });
         }
@@ -176,9 +171,7 @@ namespace Demo_BindingSource_Nhom5
             ThucHien(() =>
             {
                 using var db = new QLNVDbContext();
-                db.NhanViens.Remove(nv);
-                db.SaveChanges();
-
+                db.NhanViens.Remove(nv);db.SaveChanges();
                 bs.RemoveCurrent();                 // bảng tự bỏ dòng
             });
         }

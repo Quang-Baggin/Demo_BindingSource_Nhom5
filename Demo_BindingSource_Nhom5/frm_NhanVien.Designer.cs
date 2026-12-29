@@ -51,7 +51,6 @@
             label6 = new Label();
             btnEnter = new Button();
             btnRefesh = new Button();
-            btnXuatExcel = new Button();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
@@ -304,20 +303,12 @@
             btnRefesh.Text = "Làm Mới";
             btnRefesh.UseVisualStyleBackColor = false;
             // 
-            // btnXuatExcel
-            // 
-            btnXuatExcel.Location = new Point(0, 0);
-            btnXuatExcel.Name = "btnXuatExcel";
-            btnXuatExcel.Size = new Size(75, 23);
-            btnXuatExcel.TabIndex = 0;
-            // 
             // frm_NhanVien
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.WhiteSmoke;
             ClientSize = new Size(1432, 710);
-            Controls.Add(btnXuatExcel);
             Controls.Add(btnRefesh);
             Controls.Add(btnEnter);
             Controls.Add(txtSearch);
@@ -364,7 +355,6 @@
         private Button btnRefesh;
         private TextBox txtLuong;
         private Label label7;
-        private Button btnXuatExcel;
 
     }
 }
